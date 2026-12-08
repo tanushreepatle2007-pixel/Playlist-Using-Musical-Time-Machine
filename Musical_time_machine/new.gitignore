@@ -1,0 +1,4 @@
+browser.json
+.venv/
+.cache
+token.txt
